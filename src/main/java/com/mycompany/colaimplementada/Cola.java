@@ -74,7 +74,7 @@ public class Cola {
         System.out.println("NUMEROS INGRESADOS");
         mostrarNumeros();
         System.out.println(desencolar());
-        System.out.println("¿La cola esta vacia? "+isEmpty());
+        System.out.println("La cola esta vacia "+isEmpty());
         System.out.println("Ultimo numero de la cola: "+ peek());   
         System.out.println("NUMEROS INGRESADOS");
         mostrarNumeros();
